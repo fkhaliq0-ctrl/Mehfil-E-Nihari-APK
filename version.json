@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "desktop": {
-    "version": "1.9.34",
-    "url": "https://github.com/fkhaliq0-ctrl/Mehfil-E-Nihari-APK/releases/download/v2.0.31/Mehfil-E-Nihari-POS-v1.9.34-OfflineSetup.exe",
-    "size": 162873558,
-    "sha256": "cb5cb2c86655dcc1e50a520914e5f661d3d8f4bcfc00c379216f76efb0b7755e"
+    "version": "1.9.35",
+    "url": "https://github.com/fkhaliq0-ctrl/Mehfil-E-Nihari-APK/releases/download/v2.0.32/Mehfil-E-Nihari-POS-v1.9.35-OfflineSetup.exe",
+    "size": 162875352,
+    "sha256": "f1515c562d6bc501df3c4176c0392a38197ef19bc3703693a957100b754b1ca6"
   },
   "android": {
-    "version": "2.0.31",
-    "versionCode": 25,
-    "url": "https://github.com/fkhaliq0-ctrl/Mehfil-E-Nihari-APK/releases/download/v2.0.31/Mehfil-E-Nihari-2.0.31.apk",
-    "size": 9374811,
-    "sha256": "e21c5a112cfa959fb8314d560a322c52aa911c58acf7b35021524d6edcbd6e32",
+    "version": "2.0.32",
+    "versionCode": 26,
+    "url": "https://github.com/fkhaliq0-ctrl/Mehfil-E-Nihari-APK/releases/download/v2.0.32/Mehfil-E-Nihari-2.0.32.apk",
+    "size": 9374851,
+    "sha256": "e2987f950b49cdc4758dfa687418f6a19291732069dc2f9540ac9eb9b3139cd8",
     "signerSha256": "b79bf757a50566756376ce637d65673dd0a0a623d40d89045185654651e625af"
   }
 }
