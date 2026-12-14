@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-14",
   "desktop": {
-    "version": "1.9.38",
-    "url": "https://github.com/fkhaliq0-ctrl/Mehfil-E-Nihari-APK/releases/download/v2.0.35/Mehfil-E-Nihari-POS-v1.9.38-OfflineSetup.exe",
-    "size": 162918878,
-    "sha256": "561a9e056663558f021544177e99e0bbe8d2da3343a872bbef5a01b3676800b6"
+    "version": "1.9.39",
+    "url": "https://github.com/fkhaliq0-ctrl/Mehfil-E-Nihari-APK/releases/download/v1.9.39/Mehfil-E-Nihari-POS-v1.9.39-OfflineSetup.exe",
+    "size": 162937209,
+    "sha256": "f963453c9d07243a1f1b6ca7cba2b2ef6240bfb5b0e15fc2c3d5ec6520b93872"
   },
   "android": {
     "version": "2.0.35",
